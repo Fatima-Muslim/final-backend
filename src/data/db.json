@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_sahulat",
+      "name": "Sahulat Admin",
+      "email": "admin@sahulat.com",
+      "phone": "0300-0000000",
+      "passwordHash": "$2b$10$OJR6549jJWILu9knfSAkaeeKfsbQy92OWxUPjvzIND6IdntTVVsqq",
+      "role": "admin",
+      "createdAt": "2026-12-06T07:31:50.611Z"
+    },
+    {
+      "id": "usr_demo_sahulat",
+      "name": "Demo User",
+      "email": "demo@sahulat.com",
+      "phone": "03001234567",
+      "passwordHash": "$2b$10$cO4XNo1SdHoLrl/jiNUWEeK3OVvDj3oXS.UXn795kkRSC.LJLDdgC",
+      "role": "user",
+      "createdAt": "2026-12-06T07:31:50.611Z"
+    }
+  ],
+  "bookings": [],
+  "notifications": [],
+  "messages": [],
+  "activity": [],
+  "typing": {}
+}
